@@ -1,0 +1,9 @@
+# Ignore real config (contains DB password)
+config.php
+
+# XAMPP / system files
+*.log
+*.pid
+*.dmp
+thumbs.db
+.DS_Store
